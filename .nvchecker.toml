@@ -1,0 +1,8 @@
+[linux-rpi-lts]
+source = "regex"
+# The tags are unrelated to the kernel version. Track the rpi-X.Y.y branch of the current upstream
+# longterm series; move to the next one only once Raspberry Pi is merging stable releases into it.
+url = "https://raw.githubusercontent.com/raspberrypi/linux/rpi-6.18.y/Makefile"
+regex = '(VERSION = \d+\nPATCHLEVEL = \d+\nSUBLEVEL = \d+)\nEXTRAVERSION =[ ]*\n'
+from_pattern = 'VERSION = (\d+)\sPATCHLEVEL = (\d+)\sSUBLEVEL = (\d+)'
+to_pattern = '\1.\2.\3'
