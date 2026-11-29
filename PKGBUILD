@@ -1,7 +1,5 @@
 # Maintainer: Fermín Olaiz <fermin@olaiz.net>
 
-# @todo check BCM4345C0.hcd
-# @todo fix firmware opdepends
 # @todo replaces - what do we do with the 16k kernel?
 # @todo depends
 
@@ -92,6 +90,7 @@ package_linux-rpi-lts() {
     )
     optdepends=(
         "$pkgbase-headers: headers and scripts for building modules"
+        'firmware-raspberrypi: WiFi and Bluetooth firmware for the on-board chips'
         'linux-firmware: firmware images needed for some devices'
         'scx-scheds: to use sched-ext schedulers'
         'trusted-firmware-a-rpi4: PSCI and kexec support on the Raspberry Pi 4'

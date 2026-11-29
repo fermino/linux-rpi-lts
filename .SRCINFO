@@ -20,6 +20,7 @@ pkgname = linux-rpi-lts
 	depends = initramfs
 	depends = kmod
 	optdepends = linux-rpi-lts-headers: headers and scripts for building modules
+	optdepends = firmware-raspberrypi: WiFi and Bluetooth firmware for the on-board chips
 	optdepends = linux-firmware: firmware images needed for some devices
 	optdepends = scx-scheds: to use sched-ext schedulers
 	optdepends = trusted-firmware-a-rpi4: PSCI and kexec support on the Raspberry Pi 4
