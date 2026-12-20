@@ -70,6 +70,10 @@ prepare() {
     # kexec, only supported if using TF-A providing PSCI support
     scripts/config --enable CONFIG_KEXEC_FILE
 
+    # built-in /proc/config.gz, matching Arch
+    scripts/config --enable CONFIG_IKCONFIG
+    scripts/config --enable CONFIG_IKCONFIG_PROC
+
     scripts/config --refresh
 }
 
