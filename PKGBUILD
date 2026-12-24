@@ -5,9 +5,9 @@
 
 pkgbase=linux-rpi-lts
 pkgname=(linux-rpi-lts linux-rpi-lts-headers)
-_commit=16ae2649dcfadf9d81445b1177a3191efa3cb82e
+_commit=ffa063910ce57d4d61d31097eb8e5bf2439d336c
 _srcname="linux-$_commit"
-pkgver=6.18.68
+pkgver=6.18.70
 pkgrel=1
 pkgdesc='LTS Linux (Raspberry Pi fork)'
 arch=(aarch64)
@@ -22,7 +22,7 @@ makedepends=(
 )
 options=(!debug !strip)
 source=("https://github.com/raspberrypi/linux/archive/$_commit.tar.gz")
-sha256sums=('2f33418d3bb302e770a3d1b9863e3ba2367b2e9303e21fdf08eb6b978465d497')
+sha256sums=('c69b06017d10bb602ecc8ad0860f7091030c2117d38b083bafcf00794b2a4bb3')
 
 # Used throughout the build, to avoid repeating
 export ARCH=arm64

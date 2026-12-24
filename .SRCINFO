@@ -1,6 +1,6 @@
 pkgbase = linux-rpi-lts
 	pkgdesc = LTS Linux (Raspberry Pi fork)
-	pkgver = 6.18.68
+	pkgver = 6.18.70
 	pkgrel = 1
 	url = https://www.raspberrypi.com/
 	arch = aarch64
@@ -12,8 +12,8 @@ pkgbase = linux-rpi-lts
 	makedepends = zstd
 	options = !debug
 	options = !strip
-	source = https://github.com/raspberrypi/linux/archive/16ae2649dcfadf9d81445b1177a3191efa3cb82e.tar.gz
-	sha256sums = 2f33418d3bb302e770a3d1b9863e3ba2367b2e9303e21fdf08eb6b978465d497
+	source = https://github.com/raspberrypi/linux/archive/ffa063910ce57d4d61d31097eb8e5bf2439d336c.tar.gz
+	sha256sums = c69b06017d10bb602ecc8ad0860f7091030c2117d38b083bafcf00794b2a4bb3
 
 pkgname = linux-rpi-lts
 	depends = coreutils
